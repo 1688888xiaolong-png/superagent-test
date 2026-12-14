@@ -1,1 +1,1 @@
-Welcom to the Superagent test repository.
+Welcome to the Superagent test repository.
